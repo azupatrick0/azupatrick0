@@ -4,7 +4,7 @@
 
 ---
 
-A quality-driven software engineer with **7+ years of experience** in software testing, automation, backend and frontend development. I focus on building reliable, scalable, and user-centered systems across **web, mobile, and API platforms**.
+A quality-driven software engineer with **many years of experience** in software testing, automation, backend and frontend development. I focus on building reliable, scalable, and user-centered systems across **web, mobile, and API platforms**.
 
 ---
 
